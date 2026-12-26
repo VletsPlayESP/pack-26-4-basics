@@ -1,5 +1,5 @@
 name = "Iris Shaders"
-filename = "iris-fabric-1.12.5+mc26.4.1.jar.disabled"
+filename = "iris-fabric-1.12.5+mc26.4.1.jar"
 side = "both"
 
 [download]

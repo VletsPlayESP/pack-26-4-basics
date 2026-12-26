@@ -1,5 +1,5 @@
 name = "voxy"
-filename = "voxy-0.2.21-beta.jar.disabled"
+filename = "voxy-0.2.21-beta.jar"
 side = "both"
 
 [download]

@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "engine": "PIPELINE",
+  "radius": 256,
+  "threads": 1,
+  "tileSize": 16,
+  "msptLimit": 40,
+  "lightMode": "ACCURATE",
+  "ticketInflight": 256,
+  "sendPerTick": 24,
+  "threadPriority": 1,
+  "horizonEnabled": false,
+  "horizonDistanceK": 40,
+  "horizonDetail": 100,
+  "detailDistance": 512,
+  "detailDecorate": false
+}

@@ -51,17 +51,17 @@ metafile = true
 
 [[files]]
 file = "mods/entity-model-features.pw.toml"
-hash = "346012ad1803892740f4a6a2632dd11955f91714f2da7cd1f99701ceaf687559"
+hash = "cb8e760d8630969fb116c378f5e01b344d7b6f437bb44f49dd3d6ef486badede"
 metafile = true
 
 [[files]]
 file = "mods/esf.pw.toml"
-hash = "4297b544a73b003afdfbf74295090f0849f6026917af239905d19be8692bb615"
+hash = "71e2c1482a2b91d49f570388f11642955006a5096b9f2ffc4a14c021f984fca3"
 metafile = true
 
 [[files]]
 file = "mods/entitytexturefeatures.pw.toml"
-hash = "e74be3f3489b50f4f67b62fd5a49a02c68b306cbefe7bf2842c767eb5999fab4"
+hash = "fcb136621f1ad08f92aaa03a5bff7541c7d50e47b31a98412ae95af28d8e364f"
 metafile = true
 
 [[files]]
@@ -116,7 +116,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "39a45ec366cac829b3d746e5903047d962fcfc250c80e65d14968a4b2282fd1c"
+hash = "f86a2429a9841ad9a2204a7c8c9aa041d0266a6d08a762aac05dcd450e15ef5e"
 metafile = true
 
 [[files]]
@@ -156,7 +156,7 @@ metafile = true
 
 [[files]]
 file = "mods/particle-rain.pw.toml"
-hash = "d150b326956f7bd98282785322118b3ef72e557159ba94a88c84a63dfdd70a83"
+hash = "62b4c98a8b604800ed2b7b1f4a70ec83a343b411cd360a06584e43899a3f6252"
 metafile = true
 
 [[files]]
@@ -201,7 +201,7 @@ metafile = true
 
 [[files]]
 file = "mods/sound-physics-remastered.pw.toml"
-hash = "83b62499fceafd5d0564e2f9d90d088857b1265690d6e6dcf2ec5360147e2f28"
+hash = "ce6608af7bdeadf2d9b38a18a20618e0353c4c9880ae7784cb8ff47199cfdf7f"
 metafile = true
 
 [[files]]
@@ -221,16 +221,16 @@ metafile = true
 
 [[files]]
 file = "mods/voxy.pw.toml"
-hash = "00086e8026b72a11ef8802d31ec96a416e1c18d43a07035f40141aa6608e9d48"
+hash = "6aa8f89f2bcaa3f0d9b1b43b38bdf9933e83f7e6154448dfa8d02494bb35383c"
 metafile = true
 
 [[files]]
-file = "mods/voxy-26.4-compat-1.0.1.jar.disabled"
-hash = "df196364f78a518935008373d9ffa20444c3c7890fd865a1228a61b53aaeb3f0"
+file = "mods/voxy-26.4-compat-1.0.2.jar"
+hash = "bfbcfca9acb3950dd0add4f4726fa5310bef5877dcb8be9eeda8e7d4e7b00ca0"
 
 [[files]]
 file = "mods/voxy-worldgen.pw.toml"
-hash = "30901d41a3e816e08842ffb803ded652d5966cfe3ee7a13a6503840765ef90f8"
+hash = "b122c36d5a4454fb8a40bf1e6738e2ae8a68e97a2f85c3285ba839068e30dde8"
 metafile = true
 
 [[files]]
@@ -242,3 +242,15 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "82ab906b13ddca91868dc285709222d775797d77fc60375ec3f0fa973c9e2526"
 metafile = true
+
+[[files]]
+file = "config/iris.properties"
+hash = "2cdaa08fcc31ffcd99ee3dafa181619c732c0dbea717029452a05a0814bfe217"
+
+[[files]]
+file = "config/voxy-config.json"
+hash = "ecdd785413304fc721db43e5a8e9a430f6be3e61db24ff857908e24ed9a80631"
+
+[[files]]
+file = "config/voxyworldgenv3.json"
+hash = "3bdbfae7fe31f7fe93d7fd3097b9f7dcd7e4223e532cf472cfea3f2b206922ee"
