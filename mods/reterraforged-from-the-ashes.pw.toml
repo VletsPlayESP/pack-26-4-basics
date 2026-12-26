@@ -1,0 +1,13 @@
+name = "ReTerraForged: From the Ashes"
+filename = "reterraforged-0.0.42-fabric-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "955bc174195e6e91c401be878b9f483f406d64ae"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10496635
+project-id = 1749029

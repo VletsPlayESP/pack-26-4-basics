@@ -1,0 +1,13 @@
+name = "Inventory Management"
+filename = "inventorymanagement-fabric-2.0.3+26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F7wXag4i/versions/iSHr8ctC/inventorymanagement-fabric-2.0.3%2B26.4.jar"
+hash-format = "sha512"
+hash = "c180b39ffd85d74a4530cb1f5eb7dfe496a0065614af7e84d15b28ba0a7f3351188b1c63f3b84bd978be0ea2e106c19da6319c376cb85b9a3f132aba342f6084"
+
+[update]
+[update.modrinth]
+mod-id = "F7wXag4i"
+version = "iSHr8ctC"

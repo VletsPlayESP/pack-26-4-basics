@@ -1,0 +1,13 @@
+name = "Forge Config API Port"
+filename = "forgeconfigapiport-fabric-26.4.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ohNO6lps/versions/m3XFVcWH/forgeconfigapiport-v26.4.4-mc26.4.x%2Bfabric.jar"
+hash-format = "sha1"
+hash = "f69c01b13ce4cdc1d128e1fbbeaa21cf86ea5bf3"
+
+[update]
+[update.modrinth]
+mod-id = "ohNO6lps"
+version = "m3XFVcWH"

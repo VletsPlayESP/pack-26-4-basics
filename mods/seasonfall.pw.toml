@@ -1,0 +1,13 @@
+name = "Seasonfall"
+filename = "seasonfall-fabric-1.1.1-26.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4e1f7d4f6d1ea200ab3a5d631586fd6401c13146"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10267301
+project-id = 1725686

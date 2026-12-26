@@ -1,0 +1,13 @@
+name = "Snow! Real Magic! â"
+filename = "SnowRealMagic-mc26.4-Fabric-26.4.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iJNje1E8/versions/GblXmGFQ/SnowRealMagic-mc26.4-Fabric-26.4.4.jar"
+hash-format = "sha512"
+hash = "a1ffdefa846ecb0fbdea6121cf3b4e0737b97c8ffc9205f756e16fe881d755d5eebb0015cfbb60e543702f287f6422aacdc6b054f2bbf08f582252e667a232df"
+
+[update]
+[update.modrinth]
+mod-id = "iJNje1E8"
+version = "GblXmGFQ"

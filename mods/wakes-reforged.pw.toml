@@ -1,0 +1,13 @@
+name = "Wakes Reforged"
+filename = "wakes-26.4-Fabric-1.4.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/E0SdeAoH/versions/JCjsdxfU/wakes-26.4-Fabric-1.4.2.jar"
+hash-format = "sha512"
+hash = "24e7b56b1f91c7cdcbe39911edcfd5143c3169b66f1fb85dee9425cb292ab648ba176d2da3fa15cfc43683c743616714beeca83c6fd36dde16f49f822ae5cfec"
+
+[update]
+[update.modrinth]
+mod-id = "E0SdeAoH"
+version = "JCjsdxfU"
