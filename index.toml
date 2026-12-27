@@ -311,7 +311,7 @@ hash = "c7a453ff5e70a0ce759bb2f50b436a28fa471ee3e655ae6378388ebcf2fd4746"
 
 [[files]]
 file = "config/fsit.yml"
-hash = "052a9b438236915db72f15f388747640c44c5d9a81bae34a5b8ac0397e4e3532"
+hash = "3aa5f8ad613cd6355b00e1b9e043e6e9ca07d02a13b59893841f284a22f69a9f"
 
 [[files]]
 file = "config/iris.properties"
