@@ -1,5 +1,5 @@
 name = "Voxygen"
-filename = "voxygen-26.3-3.0.0.jar"
+filename = "voxygen-26.3-3.0.0.jar.disabled"
 side = "both"
 
 [download]

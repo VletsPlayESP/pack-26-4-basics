@@ -241,16 +241,16 @@ metafile = true
 
 [[files]]
 file = "mods/voxy.pw.toml"
-hash = "6aa8f89f2bcaa3f0d9b1b43b38bdf9933e83f7e6154448dfa8d02494bb35383c"
+hash = "00086e8026b72a11ef8802d31ec96a416e1c18d43a07035f40141aa6608e9d48"
 metafile = true
 
 [[files]]
-file = "mods/voxy-26.4-compat-1.0.2.jar"
+file = "mods/voxy-26.4-compat-1.0.2.jar.disabled"
 hash = "bfbcfca9acb3950dd0add4f4726fa5310bef5877dcb8be9eeda8e7d4e7b00ca0"
 
 [[files]]
 file = "mods/voxy-worldgen.pw.toml"
-hash = "b122c36d5a4454fb8a40bf1e6738e2ae8a68e97a2f85c3285ba839068e30dde8"
+hash = "30901d41a3e816e08842ffb803ded652d5966cfe3ee7a13a6503840765ef90f8"
 metafile = true
 
 [[files]]
