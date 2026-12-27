@@ -1,0 +1,13 @@
+name = "Enchantment Level Cap Indicator"
+filename = "enchantmentlevelcapindicator-26.4.0-2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/82BWabBj/versions/abX25qhS/enchantmentlevelcapindicator-26.4.0-2.0.jar"
+hash-format = "sha512"
+hash = "f04a440d16dce8a0c4d441c1856e8e5ff7b459ffd33f6ea7c22293431aeaabaea16ef6fb367f6b5a09c15248f51ba433559f915537e33d75aaedf0de008d81b3"
+
+[update]
+[update.modrinth]
+mod-id = "82BWabBj"
+version = "abX25qhS"

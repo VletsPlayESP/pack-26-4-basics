@@ -35,6 +35,11 @@ hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
 
 [[files]]
+file = "mods/collective.pw.toml"
+hash = "479e5c3c8e5ea12c85615003fd6181867b599dd3b8b07aa0f24addb8d1bff675"
+metafile = true
+
+[[files]]
 file = "mods/coolrain.pw.toml"
 hash = "078de3b65a3b3e03f133c8d6422091388109c373ad5bbc07500d22ae6b46e22b"
 metafile = true
@@ -47,6 +52,11 @@ metafile = true
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "1269e2c55b257aa1628619445d830a30a06b77f884917a024111e3c52ea5a547"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-level-cap-indicator.pw.toml"
+hash = "a59e703ec64d35dccfbfbec54033441348de6b2fd7478231321b05e4cb799457"
 metafile = true
 
 [[files]]
@@ -102,6 +112,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "6988ce77208a038b11a8d1c00edac85f3b605019f9d02985e94707af93697152"
+metafile = true
+
+[[files]]
+file = "mods/inline-tooltips.pw.toml"
+hash = "154745738a5722384f6d52b7544bb8538a31ff43b829c850b21388ed076fb0ab"
 metafile = true
 
 [[files]]
@@ -167,6 +182,11 @@ metafile = true
 [[files]]
 file = "mods/polymer.pw.toml"
 hash = "651fa15d02748ed9dfabe5982007fb80097fd23c9a0f43fc24b1879f159e2152"
+metafile = true
+
+[[files]]
+file = "mods/rrv.pw.toml"
+hash = "9b15c9c946938066bc2607a9fe3bac15283923c921c8bb055947b4ed38a2b40e"
 metafile = true
 
 [[files]]
@@ -251,6 +271,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fresh-animations-extensions.pw.toml"
 hash = "52f35023ae04214157e0e4b3b19f77c29d1cd03c3087624eba9545a9873f4a4d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/beautiful-enchanted-books.pw.toml"
+hash = "64c10f0482dfd50c05d9a70d8b80419b65ce4050d3db5c18f701e2e161e66fb8"
 metafile = true
 
 [[files]]
