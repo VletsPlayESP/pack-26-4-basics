@@ -279,6 +279,10 @@ hash = "64c10f0482dfd50c05d9a70d8b80419b65ce4050d3db5c18f701e2e161e66fb8"
 metafile = true
 
 [[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "c7a453ff5e70a0ce759bb2f50b436a28fa471ee3e655ae6378388ebcf2fd4746"
+
+[[files]]
 file = "config/iris.properties"
 hash = "2cdaa08fcc31ffcd99ee3dafa181619c732c0dbea717029452a05a0814bfe217"
 

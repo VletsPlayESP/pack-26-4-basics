@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "overrides": {
+    "voxy": {
+      "-depends": { "minecraft": "" },
+      "+depends": { "minecraft": "~26.4" },
+      "-breaks": { "iris": "" }
+    },
+    "voxyworldgenv3": {
+      "-depends": { "minecraft": "" },
+      "+depends": { "minecraft": "~26.4" }
+    }
+  }
+}
