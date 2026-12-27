@@ -279,6 +279,14 @@ hash = "64c10f0482dfd50c05d9a70d8b80419b65ce4050d3db5c18f701e2e161e66fb8"
 metafile = true
 
 [[files]]
+file = "player_models/Vlets.cpmmodel"
+hash = "598892c9c1f753a8c5b6d5b39c435abb0e6e47034f431f575428eda27c8ec63a"
+
+[[files]]
+file = "player_models/Shiro.cpmmodel"
+hash = "cb8a3c6a1f4da6c1adedc677c59682ff729a88395d42c2520818498597199487"
+
+[[files]]
 file = "config/fabric_loader_dependencies.json"
 hash = "c7a453ff5e70a0ce759bb2f50b436a28fa471ee3e655ae6378388ebcf2fd4746"
 
