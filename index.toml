@@ -244,6 +244,16 @@ hash = "82ab906b13ddca91868dc285709222d775797d77fc60375ec3f0fa973c9e2526"
 metafile = true
 
 [[files]]
+file = "resourcepacks/fresh-animations.pw.toml"
+hash = "10b27cf52d18a32004810346c15a4b0810c39794d4582cef8bfcfa2fbf0e1a7d"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-animations-extensions.pw.toml"
+hash = "52f35023ae04214157e0e4b3b19f77c29d1cd03c3087624eba9545a9873f4a4d"
+metafile = true
+
+[[files]]
 file = "config/iris.properties"
 hash = "2cdaa08fcc31ffcd99ee3dafa181619c732c0dbea717029452a05a0814bfe217"
 
