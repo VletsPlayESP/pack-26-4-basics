@@ -1,0 +1,13 @@
+name = "Customizable Player Models Plasmo Voice compat"
+filename = "cpm-pv-compat-1.1.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/gwGrMqDo/versions/26v9tajo/cpm-pv-compat-1.1.3.jar"
+hash-format = "sha512"
+hash = "619a8d8517ab441d445cf43f114582a8c084fa466256e5aa88dd1bec87afd44d5765e44209aaca8e8658ddabfa9a1a29fb148ea0fe31f5da30396e82656bc9a9"
+
+[update]
+[update.modrinth]
+mod-id = "gwGrMqDo"
+version = "26v9tajo"

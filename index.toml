@@ -45,6 +45,11 @@ hash = "078de3b65a3b3e03f133c8d6422091388109c373ad5bbc07500d22ae6b46e22b"
 metafile = true
 
 [[files]]
+file = "mods/cpmpvc.pw.toml"
+hash = "d22cff0ce15b01ed6459c5f6f91b0f8c39d2a0591eaf6bae9f2bc707e2f12518"
+metafile = true
+
+[[files]]
 file = "mods/custom-player-models.pw.toml"
 hash = "5b62d318e8339f538f76c2b93f0341c97c5e16cbaa711da9e59dddd13a0b4679"
 metafile = true
@@ -180,6 +185,11 @@ hash = "1204fdfb029409f0d60bde5227fafea43d030d7b50dffa8abeea612d16198906"
 metafile = true
 
 [[files]]
+file = "mods/plasmo-voice.pw.toml"
+hash = "bc02399fe95b810858d245abb8e63799c6861cb5fd4e62889018e0cd7ac1b1cd"
+metafile = true
+
+[[files]]
 file = "mods/polymer.pw.toml"
 hash = "651fa15d02748ed9dfabe5982007fb80097fd23c9a0f43fc24b1879f159e2152"
 metafile = true
@@ -280,11 +290,11 @@ metafile = true
 
 [[files]]
 file = "player_models/Vlets.cpmmodel"
-hash = "598892c9c1f753a8c5b6d5b39c435abb0e6e47034f431f575428eda27c8ec63a"
+hash = "d9232bf4af533f5c6d73850fafbdda04a762f36ab4dedfefe2fd42981e3f1367"
 
 [[files]]
 file = "player_models/Shiro.cpmmodel"
-hash = "cb8a3c6a1f4da6c1adedc677c59682ff729a88395d42c2520818498597199487"
+hash = "d5d29ea8dbbe86931c0b618e302ffa23a2f2e106b4b21c7b71e3ef377998f417"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
@@ -293,6 +303,10 @@ hash = "c7a453ff5e70a0ce759bb2f50b436a28fa471ee3e655ae6378388ebcf2fd4746"
 [[files]]
 file = "config/iris.properties"
 hash = "2cdaa08fcc31ffcd99ee3dafa181619c732c0dbea717029452a05a0814bfe217"
+
+[[files]]
+file = "config/plasmovoice/client.toml"
+hash = "510e327ad0917f7bbb1448d2234be9dcb50086be6875d2cc23ab7e73936108c7"
 
 [[files]]
 file = "config/voxy-config.json"
