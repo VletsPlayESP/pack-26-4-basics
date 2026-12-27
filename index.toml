@@ -105,6 +105,11 @@ hash = "ee5daebe9fa9af81a5efcaceda06cc735130902f009449925b0a17d3a5be522e"
 metafile = true
 
 [[files]]
+file = "mods/fsit.pw.toml"
+hash = "0c3640119f2d8637a1746d9d736a8b41531334929c4e7f5e30c35ea514b7d495"
+metafile = true
+
+[[files]]
 file = "mods/universal-graves.pw.toml"
 hash = "722bd91fb0293a76503000b19320676b4875870a322d7c0bfe3fd90b77c655fd"
 metafile = true
@@ -215,6 +220,10 @@ hash = "e1c0d7ef788e63b21d9f5969134fcfed12e468e9b7ba988f818d4531f5370532"
 metafile = true
 
 [[files]]
+file = "mods/sentarse-con-shift-1.0.0+26.4.jar"
+hash = "f4a5c63b964256ca94bd68b29fa2fabe52ecfb870c2290c175d0fd635a38b7cd"
+
+[[files]]
 file = "mods/sleep-warp-updated.pw.toml"
 hash = "07fae2a0e27d2935fcdfb00bb7b403e6774501d870a26f04858a1ff1ed9532ff"
 metafile = true
@@ -299,6 +308,10 @@ hash = "358817e598536192ac8afeb405c224129eb1ae615a672a125894a510a2d395ad"
 [[files]]
 file = "config/fabric_loader_dependencies.json"
 hash = "c7a453ff5e70a0ce759bb2f50b436a28fa471ee3e655ae6378388ebcf2fd4746"
+
+[[files]]
+file = "config/fsit.yml"
+hash = "052a9b438236915db72f15f388747640c44c5d9a81bae34a5b8ac0397e4e3532"
 
 [[files]]
 file = "config/iris.properties"

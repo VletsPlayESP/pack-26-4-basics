@@ -1,0 +1,25 @@
+# Ajustes de FSit: solo /sit y Shift + clic derecho (este ultimo lo pone el mod Sentarse con Shift).
+# Apagado: sentarse con clic normal, subirse a otros jugadores y sentarse con doble Shift. Se cambia en Mod Menu.
+version: 2
+use-server-config: false
+sitting:
+  enabled: false
+  behavior: moveable
+  centered: false
+  blocks:
+    - '#minecraft:slabs'
+    - '#minecraft:stairs'
+riding:
+  enabled: false
+  max-yaw-difference: 180
+  teleport-mode: enhanced
+sneak-activation:
+  enabled: false
+  window-ticks: 10
+  min-pitch-down: 60
+  prefer-crawl-in-tight-space: true
+commands:
+  root: true
+  sit: true
+  crawl: true
+  lay: true
