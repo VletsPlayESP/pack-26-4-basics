@@ -1,11 +1,11 @@
 name = "26.4 Basics"
-version = "2026.12.27-184405"
+version = "2026.12.27-192047"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2a8802fa2c3671fdd8a14becb5440c54753bc65f1b7be87f5dcc182a206ac4a4"
+hash = "73869dcdb6f1217f5e669febe5c9115fdce7bf764977de9961e1d03ef42798c0"
 
 [versions]
 fabric = "0.20.1"
