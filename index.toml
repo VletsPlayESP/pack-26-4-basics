@@ -224,8 +224,8 @@ hash = "e1c0d7ef788e63b21d9f5969134fcfed12e468e9b7ba988f818d4531f5370532"
 metafile = true
 
 [[files]]
-file = "mods/sentarse-con-shift-1.0.0+26.4.jar"
-hash = "f4a5c63b964256ca94bd68b29fa2fabe52ecfb870c2290c175d0fd635a38b7cd"
+file = "mods/sentarse-con-shift-1.1.0+26.4.jar"
+hash = "756a3a30c9c0833639243e271996bc4dd63e2ea440f227453074f5be06eb1dcb"
 
 [[files]]
 file = "mods/sleep-warp-updated.pw.toml"
