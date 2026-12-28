@@ -1,0 +1,13 @@
+name = "Wick"
+filename = "wick-1.1.2+mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/g0DJOFN8/versions/IlPkHShe/wick-1.1.2%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "aa40ddfcfd7c1db0e679e58bd79787f02e55f7825cd9faf2931b3b9bd3e1cc5aafb3bffcbaae0001621d8cb10b797f14cd1b249329a95573eaecb540b80d024a"
+
+[update]
+[update.modrinth]
+mod-id = "g0DJOFN8"
+version = "IlPkHShe"

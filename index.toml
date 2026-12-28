@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/antorcha-de-salida-1.0.1+26.4.jar"
+hash = "a49258d02235b2aece1a239e29be85504bf38edc77b269f00637f1514444a205"
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "2f2051025788edb8f8b1095312a76feef2c5a999be6753fb335fb8fb8b77ef5c"
 metafile = true
@@ -275,6 +279,11 @@ metafile = true
 [[files]]
 file = "mods/wakes-reforged.pw.toml"
 hash = "359d7e7383bd5a55895218a653c9cfcbd81a6ee2880d57cc651f72617b5139bd"
+metafile = true
+
+[[files]]
+file = "mods/wick-lights.pw.toml"
+hash = "c3f5f02c8d6f18ec7fa63a36b30882bc65f59341f37dfe933523464b1714681a"
 metafile = true
 
 [[files]]
