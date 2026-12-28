@@ -44,6 +44,11 @@ hash = "479e5c3c8e5ea12c85615003fd6181867b599dd3b8b07aa0f24addb8d1bff675"
 metafile = true
 
 [[files]]
+file = "mods/continuity.pw.toml"
+hash = "28d56c0625696a88baa7b7a1b86d1d6965e078ba1f7f7c2fd523aa69a98ed08b"
+metafile = true
+
+[[files]]
 file = "mods/coolrain.pw.toml"
 hash = "078de3b65a3b3e03f133c8d6422091388109c373ad5bbc07500d22ae6b46e22b"
 metafile = true
@@ -122,6 +127,10 @@ metafile = true
 file = "mods/hide-armor-mod.pw.toml"
 hash = "1a149b81b4f68bb7609828a15442e8fe90cda55781d091c5ae898922fd056406"
 metafile = true
+
+[[files]]
+file = "mods/hojas-al-talar-1.0.0+26.4.jar"
+hash = "01734e752d94a3ae93f8e69f2aa23813862214789b777db76c409956ed4d9c34"
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
