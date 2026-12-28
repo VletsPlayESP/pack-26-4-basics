@@ -25,6 +25,10 @@ hash = "177811091b98bfc8b50b9cb7675483e1ce93135437f6b1e68c5d28dce9dd1704"
 metafile = true
 
 [[files]]
+file = "mods/boton-e4all-1.0.0+26.4.jar"
+hash = "2d6c0ac65c95157690ea6beb83725b11165865d92a41ebb6ba187cd24b112820"
+
+[[files]]
 file = "mods/c2me-fabric.pw.toml"
 hash = "bd00203527ba6b9da75423e11ad78566989b6ef910791946973df8ddb3f594dd"
 metafile = true
@@ -66,6 +70,11 @@ metafile = true
 [[files]]
 file = "mods/cubes-without-borders.pw.toml"
 hash = "1269e2c55b257aa1628619445d830a30a06b77f884917a024111e3c52ea5a547"
+metafile = true
+
+[[files]]
+file = "mods/e4all.pw.toml"
+hash = "e25a8765fdb82b6f39a29453c4148dcee10c03db58bbe802ce06df96cfbd39af"
 metafile = true
 
 [[files]]
