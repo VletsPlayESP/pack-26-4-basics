@@ -69,8 +69,8 @@ hash = "1269e2c55b257aa1628619445d830a30a06b77f884917a024111e3c52ea5a547"
 metafile = true
 
 [[files]]
-file = "mods/dormir-juntos-3.3.0+26.4.jar"
-hash = "10dbb9e862792b7f9640c66d5ec5429d00e9477f7d67e285328a0641111eb18f"
+file = "mods/dormir-juntos-3.4.0+26.4.jar"
+hash = "8759d73c02c196aa8688028d92175cc0dd103d86edbcce196b85b072338cb388"
 
 [[files]]
 file = "mods/enchantment-level-cap-indicator.pw.toml"
