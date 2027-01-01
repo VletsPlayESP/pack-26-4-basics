@@ -311,16 +311,20 @@ hash = "759477a1b77125be11ba81d08323ab0f26ef2bc3194a9175980e4b7ff4e13f88"
 metafile = true
 
 [[files]]
-file = "player_models/Vlets.cpmmodel"
-hash = "24bbf170ae166e430a30d3c141d4127ac7ff20e6134ab4f11ef1178004e8546e"
+file = "player_models/Ensayo.cpmmodel"
+hash = "8ee6b46ad53ca2a13fbae0cf9776dbbb91c0273c134b4a7d5f309dd085f86dd9"
+
+[[files]]
+file = "player_models/Queso.cpmmodel"
+hash = "8ee6b46ad53ca2a13fbae0cf9776dbbb91c0273c134b4a7d5f309dd085f86dd9"
 
 [[files]]
 file = "player_models/Shiro.cpmmodel"
 hash = "632b933fa5fcc6559284ee385c15c9903438dcfa94db3f61c30917c5c2f266c1"
 
 [[files]]
-file = "player_models/Queso.cpmmodel"
-hash = "8ee6b46ad53ca2a13fbae0cf9776dbbb91c0273c134b4a7d5f309dd085f86dd9"
+file = "player_models/Vlets.cpmmodel"
+hash = "24bbf170ae166e430a30d3c141d4127ac7ff20e6134ab4f11ef1178004e8546e"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
