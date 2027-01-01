@@ -330,7 +330,11 @@ hash = "d9232bf4af533f5c6d73850fafbdda04a762f36ab4dedfefe2fd42981e3f1367"
 
 [[files]]
 file = "player_models/Shiro.cpmmodel"
-hash = "1d439b64b172f20f0f7cd7d61ec6c723040e8132746a7a957a6e0d4c084a526c"
+hash = "4297fd55908127ead0b54851ae390261ccaa7ec105aaf3021d048f74a0187991"
+
+[[files]]
+file = "player_models/Queso.cpmmodel"
+hash = "2b7672043e1fb6ab95740c542307c9cc1e2371058df63b2a91ee44f26c8ea13c"
 
 [[files]]
 file = "config/fabric_loader_dependencies.json"
