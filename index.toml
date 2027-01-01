@@ -311,10 +311,6 @@ hash = "759477a1b77125be11ba81d08323ab0f26ef2bc3194a9175980e4b7ff4e13f88"
 metafile = true
 
 [[files]]
-file = "player_models/Ensayo.cpmmodel"
-hash = "8ee6b46ad53ca2a13fbae0cf9776dbbb91c0273c134b4a7d5f309dd085f86dd9"
-
-[[files]]
 file = "player_models/Queso.cpmmodel"
 hash = "8ee6b46ad53ca2a13fbae0cf9776dbbb91c0273c134b4a7d5f309dd085f86dd9"
 
