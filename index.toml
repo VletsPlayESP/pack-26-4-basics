@@ -30,10 +30,6 @@ hash = "bd00203527ba6b9da75423e11ad78566989b6ef910791946973df8ddb3f594dd"
 metafile = true
 
 [[files]]
-file = "mods/camara-al-dormir-1.6.0+26.4.jar"
-hash = "fa8b6a0706f0ae67a65343ed4da1182f34cdaca2496f6425b79286543aadfcd4"
-
-[[files]]
 file = "mods/cloth-config.pw.toml"
 hash = "d1baa3277f105b145615790ea6c7f5ad57308a3c5480242dc4d25dfb33b6bfe9"
 metafile = true
@@ -69,8 +65,8 @@ hash = "1269e2c55b257aa1628619445d830a30a06b77f884917a024111e3c52ea5a547"
 metafile = true
 
 [[files]]
-file = "mods/dormir-juntos-3.6.0+26.4.jar"
-hash = "347e74c80af52f8afd3e5ca835bf74203706a7c8efbae02753dc917313741d98"
+file = "mods/dormir-juntos-3.7.0+26.4.jar"
+hash = "938e1c3fc40485a552bf046854ce6a2448f65c050bad335080234e35289a1f10"
 
 [[files]]
 file = "mods/enchantment-level-cap-indicator.pw.toml"
