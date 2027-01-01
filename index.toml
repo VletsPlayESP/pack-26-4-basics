@@ -60,8 +60,8 @@ hash = "1269e2c55b257aa1628619445d830a30a06b77f884917a024111e3c52ea5a547"
 metafile = true
 
 [[files]]
-file = "mods/dormir-juntos-3.8.0+26.4.jar"
-hash = "fdd96e9198ba65902286cf244edb057dd2bca7275b1daaccde3bbdeaa0676d3e"
+file = "mods/dormir-juntos-2.0.0+26.4.jar"
+hash = "b6bd38c005ff166fe5690dfe96706e5fd5a626425b85c6c479764050978516e2"
 
 [[files]]
 file = "mods/enchantment-level-cap-indicator.pw.toml"
@@ -116,11 +116,6 @@ metafile = true
 [[files]]
 file = "mods/universal-graves.pw.toml"
 hash = "722bd91fb0293a76503000b19320676b4875870a322d7c0bfe3fd90b77c655fd"
-metafile = true
-
-[[files]]
-file = "mods/hide-armor-mod.pw.toml"
-hash = "1a149b81b4f68bb7609828a15442e8fe90cda55781d091c5ae898922fd056406"
 metafile = true
 
 [[files]]
