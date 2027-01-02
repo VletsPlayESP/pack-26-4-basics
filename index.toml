@@ -213,6 +213,11 @@ hash = "e1c0d7ef788e63b21d9f5969134fcfed12e468e9b7ba988f818d4531f5370532"
 metafile = true
 
 [[files]]
+file = "mods/sleep-warp-updated.pw.toml"
+hash = "07fae2a0e27d2935fcdfb00bb7b403e6774501d870a26f04858a1ff1ed9532ff"
+metafile = true
+
+[[files]]
 file = "mods/snow-real-magic.pw.toml"
 hash = "72029e888bdfdd52fdeca35483b386232a5d5f0c1f60650c47b520d6ccdab4d5"
 metafile = true
@@ -314,6 +319,10 @@ hash = "3aa5f8ad613cd6355b00e1b9e043e6e9ca07d02a13b59893841f284a22f69a9f"
 [[files]]
 file = "config/iris.properties"
 hash = "2cdaa08fcc31ffcd99ee3dafa181619c732c0dbea717029452a05a0814bfe217"
+
+[[files]]
+file = "config/sleepwarp.json"
+hash = "d6db0ad293447207ced7c1a491a20c1539db085ad8d0638943d927b214d3f448"
 
 [[files]]
 file = "config/voxy-config.json"
