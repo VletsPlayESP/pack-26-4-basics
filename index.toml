@@ -213,11 +213,6 @@ hash = "e1c0d7ef788e63b21d9f5969134fcfed12e468e9b7ba988f818d4531f5370532"
 metafile = true
 
 [[files]]
-file = "mods/sleep-warp-updated.pw.toml"
-hash = "07fae2a0e27d2935fcdfb00bb7b403e6774501d870a26f04858a1ff1ed9532ff"
-metafile = true
-
-[[files]]
 file = "mods/snow-real-magic.pw.toml"
 hash = "72029e888bdfdd52fdeca35483b386232a5d5f0c1f60650c47b520d6ccdab4d5"
 metafile = true
